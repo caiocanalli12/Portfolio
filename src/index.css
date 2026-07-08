@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  :root {
+    --bg-main: #e6eed6;
+    --bg-elevation: #e6eed6; /* Fallback for elevation in light mode */
+    --text-main: #090c02;
+    --text-subtle: #bbc5aa;
+    --border-subtle: #bbc5aa;
+    --accent: #a72608;
+  }
+
+  .dark {
+    --bg-main: #090c02;
+    --bg-elevation: #1b2012;
+    --text-main: #e6eed6;
+    --text-subtle: #bbc5aa;
+    --border-subtle: #1b2012;
+    --accent: #a72608;
+  }
+
+  body {
+    @apply bg-main text-main font-body leading-relaxed transition-colors duration-300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold tracking-tight;
+  }
+}
