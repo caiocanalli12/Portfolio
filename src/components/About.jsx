@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <section id="sobre" className="w-full py-20 lg:py-24 px-6 md:px-12 flex justify-center">
+    <section id="about" className="w-full py-20 lg:py-24 px-6 md:px-12 flex justify-center">
       <div className="max-w-3xl w-full">
         <h2 className="font-heading font-bold text-2xl md:text-3xl text-main mb-8">
           About me

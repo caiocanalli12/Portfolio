@@ -1,3 +1,5 @@
+import caioImg from '../assets/eu.png';
+
 export default function Hero() {
   return (
     <section className="w-full min-h-[75vh] px-6 md:px-12 py-12 flex flex-col md:flex-row items-center justify-center gap-12 lg:gap-24">
@@ -11,20 +13,19 @@ export default function Hero() {
         </p>
         
         <div className="mt-10">
-          <a href="#contact" className="inline-block bg-accent text-[#e6eed6] px-8 py-4 rounded-full font-heading font-bold text-lg hover:opacity-90 transition-opacity shadow-sm">
+          <button 
+            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            className="inline-block bg-accent text-[#e6eed6] px-8 py-4 rounded-full font-heading font-bold text-lg hover:opacity-90 transition-opacity shadow-sm"
+          >
             Contact Me
-          </a>
+          </button>
         </div>
       </div>
 
       {/* Coluna da Direita (Foto) */}
       <div className="w-full md:w-[40%] flex justify-center md:justify-end items-center mt-12 md:mt-0">
         <div className="w-64 h-80 md:w-80 md:h-[28rem] border-2 border-subtle rounded-3xl overflow-hidden bg-elevation flex items-center justify-center transition-transform hover:scale-[1.02] duration-500">
-          <span className="text-subtle font-body italic text-lg">Your Photo Here</span>
-          {/* 
-            Substitua a tag <span> acima por sua imagem real:
-            <img src="/sua-foto.jpg" alt="Caio Canalli" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" /> 
-          */}
+          <img src={caioImg} alt="Caio Canalli" className="w-full h-full object-cover transition-all duration-700" /> 
         </div>
       </div>
     </section>

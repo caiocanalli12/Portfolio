@@ -4,7 +4,7 @@
 @layer base {
   :root {
     --bg-main: #e6eed6;
-    --bg-elevation: #e6eed6; /* Fallback for elevation in light mode */
+    --bg-elevation: #bbc5aa; /* Cor baseada na sugestão do usuário para cartões claros */
     --text-main: #090c02;
     --text-subtle: #bbc5aa;
     --border-subtle: #bbc5aa;

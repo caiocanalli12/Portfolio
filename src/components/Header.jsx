@@ -23,15 +23,18 @@ export default function Header() {
       <div className="flex items-center gap-6 md:gap-8">
         {/* Navegação Desktop */}
         <nav className="hidden md:flex gap-8">
-          {['About', 'Skills', 'Projects', 'Contact'].map((item) => (
-            <a
-              key={item}
-              href={`#${item.toLowerCase()}`}
-              className="font-body text-main hover:text-accent transition-colors duration-300 text-lg"
-            >
-              {item}
-            </a>
-          ))}
+          {['About Me', 'Skills', 'Projects', 'Contact'].map((item) => {
+            const sectionId = item === 'About Me' ? 'about' : item.toLowerCase();
+            return (
+              <button
+                key={item}
+                onClick={() => document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })}
+                className="font-body text-main hover:text-accent transition-colors duration-300 text-lg cursor-pointer"
+              >
+                {item}
+              </button>
+            );
+          })}
         </nav>
 
         {/* Theme Toggle */}

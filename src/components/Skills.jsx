@@ -1,10 +1,16 @@
-import { FaJava, FaLaptopCode, FaBrain, FaSync, FaPuzzlePiece, FaGithub, FaChartBar } from 'react-icons/fa';
-import { SiC, SiN8N } from 'react-icons/si';
+import { FaJava, FaLaptopCode, FaBrain, FaSync, FaPuzzlePiece, FaGithub, FaChartBar, FaPython } from 'react-icons/fa';
+import { SiC, SiN8N, SiMysql, SiSqlite, SiPostgresql, SiFlutter, SiDart } from 'react-icons/si';
 import { TbApi } from 'react-icons/tb';
 
 const skills = [
+  { name: 'Python', icon: FaPython },
   { name: 'Java', icon: FaJava },
   { name: 'C', icon: SiC },
+  { name: 'Flutter', icon: SiFlutter },
+  { name: 'Dart', icon: SiDart },
+  { name: 'MySQL', icon: SiMysql },
+  { name: 'PostgreSQL', icon: SiPostgresql },
+  { name: 'SQLite', icon: SiSqlite },
   { name: 'Web Developing', icon: FaLaptopCode },
   { name: 'n8n', icon: SiN8N },
   { name: 'API Integration', icon: TbApi },
